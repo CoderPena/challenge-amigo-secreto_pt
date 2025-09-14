@@ -3,6 +3,8 @@
 Uma aplicação web simples e interativa para organizar e realizar sorteios de amigo secreto.  
 Permite adicionar participantes, listar os nomes, realizar um sorteio aleatório e reiniciar o jogo sem dependências externas.
 
+🌐 **Acesse o site online:** [Visualizar Projeto](https://coderpena.github.io/challenge-amigo-secreto_pt/)
+
 ---
 
 ## 🚀 Tecnologias utilizadas
